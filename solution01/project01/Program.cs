@@ -154,7 +154,7 @@ namespace project01
             }
         }
 
-        // Add product to cart
+        // Add products to cart
         static void AddToCart(int productId, int quantity)
         {
             // Check if product exists
