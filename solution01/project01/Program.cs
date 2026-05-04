@@ -23,6 +23,7 @@ namespace project01
         {
             while (true)
             {
+                Console.WriteLine("\n1. E-Commerce System");
                 Console.WriteLine("\n1. Add Product");
                 Console.WriteLine("2. View Products");
                 Console.WriteLine("3. Search Product");
