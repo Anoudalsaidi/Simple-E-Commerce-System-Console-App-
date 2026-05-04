@@ -23,7 +23,7 @@ namespace project01
         {
             while (true)
             {
-                Console.WriteLine("\n1. E-Commerce System");
+                Console.WriteLine("\n ###### E-Commerce System ######");
                 Console.WriteLine("\n1. Add Product");
                 Console.WriteLine("2. View Products");
                 Console.WriteLine("3. Search Product");
@@ -106,6 +106,7 @@ namespace project01
 
         static void SearchMenu()
         {
+            Console.WriteLine("\n Plz Select Search Method ");
             Console.WriteLine("1. By ID\n2. By Name");
 
             if (!int.TryParse(Console.ReadLine(), out int choice))
